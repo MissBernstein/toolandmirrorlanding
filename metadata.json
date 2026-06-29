@@ -1,0 +1,8 @@
+{
+  "name": "Between Tool and Mirror",
+  "description": "An immersive landing page and reflective guide for Leyla Stuber's book 'Between Tool and Mirror', exploring psychological, somatic, and spiritual relationships with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
